@@ -1,5 +1,6 @@
 # MDP_Otimiza-o_Inteira_2026
 # Processo de Decisão de Markov aplicado ao Problema de Roteamento de Veículos com Demandas Estocásticas
+Projeto desenvolvido na disciplina de Otimização Inteira – 2026.
 
 ## Sobre o projeto
 
@@ -45,7 +46,7 @@ em que:
 - $l$: carga restante no veículo;
 - $x_i$: demanda restante do cliente $i$.
 
-O valor $$x_i=-1$$ representa um cliente cuja demanda ainda não foi revelada. Quando a demanda é conhecida, $$x_i$$ representa a quantidade ainda não atendida.
+O valor $x_i=-1$ representa um cliente cuja demanda ainda não foi revelada. Quando a demanda é conhecida, $x_i$ representa a quantidade ainda não atendida.
 
 O processo de decisão é descrito pela equação de Bellman:
 
@@ -94,11 +95,11 @@ Foram realizados três experimentos computacionais para investigar o comportamen
 
 O número de clientes é variado entre:
 
-\[
+$$
 n\in\{2,3,4,5\}
-\]
+$$
 
-A capacidade do veículo é mantida fixa em \(Q=5\).
+A capacidade do veículo é mantida fixa em $Q=5$.
 
 O experimento investiga a influência do número de clientes sobre:
 
@@ -111,11 +112,11 @@ O experimento investiga a influência do número de clientes sobre:
 
 A capacidade do veículo é variada entre:
 
-\[
+$$
 Q\in\{3,5,7,9,12\}
-\]
+$$
 
-O número de clientes é mantido fixo em \(n=3\).
+O número de clientes é mantido fixo em $n=3$.
 
 O objetivo é avaliar como a capacidade do veículo influencia a distância esperada percorrida e o esforço computacional necessário para resolver o problema.
 
