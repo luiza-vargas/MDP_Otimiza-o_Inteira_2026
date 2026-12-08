@@ -51,10 +51,7 @@ O valor $x_i=-1$ representa um cliente cuja demanda ainda não foi revelada. Qua
 O processo de decisão é descrito pela equação de Bellman:
 $$
 V(s)=\min_{d\in D(s)}
-\left\{
-c(s,d)+
-\sum_{s'}P(s'|s,d)V(s')
-\right\}
+\{c(s,d)+\sum_{s'}P(s'|s,d)V(s')\}
 $$
 em que:
 
