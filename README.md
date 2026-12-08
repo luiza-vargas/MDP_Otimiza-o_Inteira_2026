@@ -35,34 +35,34 @@ O modelo considera a obtenção tardia de informações sobre as demandas (*late
 
 Um estado do sistema é representado por:
 
-\[
+$$
 s=(r,l,x_1,\ldots,x_n)
-\]
+$$
 
 em que:
 
-- \(r\): localização atual do veículo;
-- \(l\): carga restante no veículo;
-- \(x_i\): demanda restante do cliente \(i\).
+- $r$: localização atual do veículo;
+- $l$: carga restante no veículo;
+- $x_i$: demanda restante do cliente $i$.
 
-O valor \(x_i=-1\) representa um cliente cuja demanda ainda não foi revelada. Quando a demanda é conhecida, \(x_i\) representa a quantidade ainda não atendida.
+O valor $$x_i=-1$$ representa um cliente cuja demanda ainda não foi revelada. Quando a demanda é conhecida, $$x_i$$ representa a quantidade ainda não atendida.
 
 O processo de decisão é descrito pela equação de Bellman:
 
-\[
+$$
 V(s)=\min_{d\in D(s)}
 \left\{
 c(s,d)+
 \sum_{s'}P(s'|s,d)V(s')
 \right\}
-\]
+$$
 
 em que:
 
-- \(V(s)\) representa o custo esperado mínimo a partir do estado \(s\);
-- \(D(s)\) é o conjunto de ações admissíveis no estado;
-- \(c(s,d)\) é o custo imediato da decisão;
-- \(P(s'|s,d)\) representa a probabilidade de transição para o estado \(s'\), dada a decisão \(d\).
+- $$V(s)$$ representa o custo esperado mínimo a partir do estado $$s$$;
+- $$D(s)$$ é o conjunto de ações admissíveis no estado;
+- $$c(s,d)$$ é o custo imediato da decisão;
+- $$P(s'|s,d)$$ representa a probabilidade de transição para o estado $$s'$$, dada a decisão $$d$$.
 
 Neste projeto, o custo de deslocamento corresponde à distância entre as localidades.
 
