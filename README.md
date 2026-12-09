@@ -170,8 +170,4 @@ A política de referência é utilizada exclusivamente como parâmetro de compar
 
 DROR, M.; LAPORTE, G.; TRUDEAU, P. Vehicle routing with stochastic demands: properties and solution frameworks. *Transportation Science*, v. 23, n. 3, p. 166–176, 1989.
 
-## Autoria
 
-**Luiza Claro Vargas**
-
-Graduanda em Ciência e Tecnologia (BCT) – Universidade Federal de São Paulo (UNIFESP).
